@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+body {
+  background-image: url("./assets/Moon.svg");
+  background-size: cover;
+}
